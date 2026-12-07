@@ -22,16 +22,19 @@ tracking.
 
 ## Install
 
-1. Download `LinkShelf-vX.Y.Z.apk` from the [Releases](../../releases) page.
-2. Install it on the TV over ADB:
+Download `LinkShelf-vX.Y.Z.apk` from the [Releases](../../releases) page, then get it onto the TV with any one
+of these:
 
-   ```bash
-   adb connect <tv ip>:5555
-   adb install LinkShelf-vX.Y.Z.apk
-   ```
+| Option | How |
+|---|---|
+| **USB drive** | Copy the APK to a USB stick, plug it into the TV, open it with a file manager app on the TV (for example *X-plore* or *File Commander*) and choose Install. |
+| **Send Files to TV** | Install the free *Send Files to TV* app on the TV and on your phone or computer, send the APK over Wi-Fi, then open it on the TV to install. |
+| **Downloader app** | Install *Downloader* on the TV, enter the APK's release URL, and install when the download finishes. |
+| **Cloud drive** | Put the APK in Google Drive or similar, open it on the TV with a file manager or browser that can reach it, and install. |
+| **ADB** | `adb connect <tv ip>:5555` then `adb install LinkShelf-vX.Y.Z.apk` from a computer on the same Wi-Fi. |
 
-   You can also copy the APK to a USB stick and open it with a file manager on the TV.
-3. Open **Link Shelf** from the apps row.
+For every option except ADB, the TV will ask to allow "install unknown apps" for the app you opened the APK
+with: allow it once. Then open **Link Shelf** from the apps row.
 
 Requires Android 5.0 (API 21) or newer. Works on Android TV and Google TV; it needs no touchscreen.
 

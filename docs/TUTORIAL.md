@@ -2,13 +2,24 @@
 
 ## 1. Install the app
 
-You need the APK from the [Releases](../../releases) page and a way to install it on the TV.
+Get the APK from the [Releases](../../releases) page, then put it on the TV with whichever option suits you.
 
-**With ADB (recommended)**
+**USB drive**: copy the APK to a USB stick, plug it into the TV, and open the file with a file manager app on the
+TV (such as X-plore or File Commander). Choose Install.
+
+**Send Files to TV**: install the free *Send Files to TV* app on the TV and on your phone or computer, send the
+APK over Wi-Fi, then open it on the TV.
+
+**Downloader app**: install *Downloader* on the TV, type the APK's download URL from the Releases page, and
+install when it finishes.
+
+**Cloud drive**: put the APK in Google Drive or similar and open it on the TV with a file manager or browser.
+
+**ADB** (from a computer):
 
 1. On the TV, turn on *Developer options* (Settings > About, press Build 7 times) and then *USB debugging* or
    *Network debugging*.
-2. On your computer, with the TV on the same Wi-Fi:
+2. With the TV on the same Wi-Fi:
 
    ```bash
    adb connect <tv ip>:5555
@@ -17,8 +28,8 @@ You need the APK from the [Releases](../../releases) page and a way to install i
 
    The TV may ask you to allow the computer. Choose *Always allow*.
 
-**With a USB stick**: copy the APK to the stick, plug it into the TV, and open the file with a file manager app.
-You may need to allow "install unknown apps" for that file manager.
+For every option except ADB, the TV asks you to allow "install unknown apps" for the app you opened the APK with.
+Allow it once, then go back and finish the install.
 
 ## 2. Open Link Shelf and find its address
 
