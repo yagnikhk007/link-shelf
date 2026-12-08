@@ -12,6 +12,8 @@ tracking.
 
 - **Send to TV from your phone.** Open the address shown on the TV in your phone's browser, paste a link, tap
   *Send to TV*. It shows up on the TV instantly.
+- **Drop a video, watch it on the TV.** Drag a video file from your computer onto the same page (or tap to pick
+  one on a phone). The TV plays it while the browser sends it, so nothing is saved to the TV's storage.
 - **Plays direct streams itself.** `.mp4`, `.mkv`, `.webm`, `.mov`, `.ts`, `.m3u8` (HLS), `.mp3`, `.m4a`, `.aac`,
   `.flac` and `.ogg` links open in a built-in ExoPlayer (Media3) player with remote-friendly controls.
 - **Hands everything else to the right app.** YouTube links open in SmartTube or YouTube, web pages in a TV
@@ -62,6 +64,7 @@ including a stable signing key, is in [docs/RELEASING.md](docs/RELEASING.md).
 - The phone page has no password. Anyone on your Wi-Fi can open it while the app is on screen.
 - 4K and other very heavy videos can fail on TVs with weak decoders; the player then tries a software decoder
   and may stutter. See the [tutorial's troubleshooting](docs/TUTORIAL.md#troubleshooting).
+- A dropped video plays only while the page stays open and the sending device stays awake.
 - Only direct media links play inside the app. Sites that need a login or hide the file behind a web page do not.
 
 ## License

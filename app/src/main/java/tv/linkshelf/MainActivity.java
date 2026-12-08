@@ -18,14 +18,13 @@ import java.util.*;
 
 public class MainActivity extends Activity {
     private Store store;
-    private WebServer web;
     private ListView list;
     private TextView hint;
     private List<Store.Link> links = new ArrayList<>();
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
-        store = new Store(this);
+        store = App.store;
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setBackgroundColor(Color.parseColor("#101418"));
@@ -64,17 +63,16 @@ public class MainActivity extends Activity {
         });
         list.setOnItemClickListener((a, v, i, id) -> play(links.get(i)));
         list.setOnItemLongClickListener((a, v, i, id) -> { showMenu(i); return true; });
-        web = new WebServer(store, () -> runOnUiThread(this::refresh));
     }
 
     @Override protected void onStart() {
         super.onStart();
-        web.start();
+        App.onChange = () -> runOnUiThread(this::refresh);
         refresh();
     }
 
     @Override protected void onStop() {
-        web.stop();
+        App.onChange = null;
         super.onStop();
     }
 
@@ -83,7 +81,7 @@ public class MainActivity extends Activity {
         ((BaseAdapter) list.getAdapter()).notifyDataSetChanged();
         String ip = localIp();
         hint.setText(ip == null ? "No network: connect the TV to Wi-Fi to add links from your phone"
-            : "Add links from your phone: open  http://" + ip + ":" + WebServer.PORT
+            : "Add links or play a file: open  http://" + ip + ":" + WebServer.PORT
               + (links.isEmpty() ? "" : "     (hold OK for more options)"));
         list.requestFocus();
     }

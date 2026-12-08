@@ -74,7 +74,17 @@ On the TV, move to a link with the arrow keys and press **OK**.
 | Open with another app | Sends it to another app on the TV |
 | Delete | Removes it from the shelf |
 
-## 5. Where the links are kept
+## 5. Play a video from your computer or phone
+
+1. Open Link Shelf on the TV and its address in your browser.
+2. Drag a video onto the dashed box, or tap the box and choose a file.
+3. The TV starts playing. Use the TV remote to pause and seek; Back stops it.
+
+Keep the page open until you finish watching: the browser streams the video as the TV plays it.
+Nothing is copied to the TV, so the file can be larger than its free space. Phones may pause the page when the
+screen locks, so a computer works best for long videos. The same codec limits as for links apply.
+
+## 6. Where the links are kept
 
 All links are in a single file, `links.json`, in the app's private storage on the TV. Nothing is uploaded.
 Uninstalling the app or clearing its data removes the list.
@@ -103,5 +113,5 @@ Link Shelf only plays direct media links. Use *Open with another app* with a TV 
 ## Security notes
 
 - The phone page has no password. While Link Shelf is open, anyone on your home Wi-Fi who knows the address can
-  add or remove links. Close the app when you are done, or do not use it on a shared network.
+  add or remove links, or play a file on the TV. Close the app when you are done, or do not use it on a shared network.
 - The app asks for network access only to serve that page and to stream the links you play.
